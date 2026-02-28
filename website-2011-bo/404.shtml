@@ -1,0 +1,7 @@
+<script type="text/javascript">
+<!--
+window.location = "http://lysle.net/cnd/404.php?f=<!--#echo var="REQUEST_URI" -->"
+//-->
+</script>
+
+<!-- this is now redirecting you to a proper custom error message area.  i have to write a bunch of junk here to my message exceedes 512 characters and internet explorer wont ignore my custom error message.  this is now redirecting you to a proper custom error message area.  i have to write a bunch of junk here to my message exceedes 512 characters and internet explorer wont ignore my custom error message.  this is now redirecting you to a proper custom error message area.  i have to write a bunch of junk here to my message exceedes 512 characters and internet explorer wont ignore my custom error message.  this is now redirecting you to a proper custom error message area.  i have to write a bunch of junk here to my message exceedes 512 characters and internet explorer wont ignore my custom error message.  -->

@@ -1,0 +1,1 @@
+<center><font size=-2><br>   <br><b><a class=link href="javascript:window.external.AddFavorite('http://www.xanthians.com/bo/', 'Brooms Online')">~ Brooms Online ~</a></b><br>Made by <a class=link href=about.php>Wormy</a> <br> Thanks to <a target=paul class=link href=http://brighton.ncsa.uiuc.edu/~prajlich/>Paul Rajlich</a>
